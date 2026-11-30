@@ -238,7 +238,7 @@ addLayer("p", {
     11: {
       title: "Start the game",
       description: "Points gain Based on Star",
-      cost: new Decimal(1),
+      cost: new Decimal(0),
       effect() {
         let Star =
           player.p && player.p.points ? player.p.points : new Decimal(0);
@@ -251,7 +251,7 @@ addLayer("p", {
     12: {
       title: "Lets Start!",
       description: "Points gain Based on Star again!",
-      cost: new Decimal(50),
+      cost: new Decimal(10),
       effect() {
         let Star =
           player.p && player.p.points ? player.p.points : new Decimal(0);
@@ -267,7 +267,7 @@ addLayer("p", {
     13: {
       title: "Faster!",
       description: "Star gain Based on Star",
-      cost: new Decimal(100),
+      cost: new Decimal(40),
       effect() {
         let Star =
           player.p && player.p.points ? player.p.points : new Decimal(0);
@@ -299,7 +299,7 @@ addLayer("p", {
     14: {
       title: "Enjoy!",
       description: "Mult Star gain by 1.5 and point gain by 3.",
-      cost: new Decimal(500),
+      cost: new Decimal(60),
       unlocked() {
         return hasUpgrade("p", "13");
       },
@@ -315,7 +315,7 @@ addLayer("p", {
     16: {
       title: "More love, more luck",
       description: "Mult Star gain based on points",
-      cost: new Decimal(1e6),
+      cost: new Decimal(10000),
       effect() {
         let points = player.points ? player.points : new Decimal(0);
         if (points.lt(1e7)) return new Decimal(1);
@@ -332,7 +332,7 @@ addLayer("p", {
     21: {
       title: "More luck, more love",
       description: "Mult points gain based on points",
-      cost: new Decimal(2e8),
+      cost: new Decimal(1e6),
       effect() {
         let points = player.points ? player.points : new Decimal(0);
         if (points.lt(1e8)) return new Decimal(1);
@@ -349,7 +349,7 @@ addLayer("p", {
     22: {
       title: "MORE CELESTIAL WHEN",
       description: " 'Faster!' effect mult based on Star",
-      cost: new Decimal(1e10),
+      cost: new Decimal(1e8),
       effect() {
         // ⭐️ 如果還沒買升級 18，強制回傳 1 倍（不影響原本效果）
         if (!hasUpgrade("p", 22)) return new Decimal(1);
@@ -391,7 +391,7 @@ addLayer("p", {
     32: {
       title: "The booster V2",
       description: "Mult point gain by 1e4 but Star^0.95",
-      cost: new Decimal(3e22),
+      cost: new Decimal(3e10),
       unlocked() {
         return hasUpgrade("p", "31");
       },
@@ -412,7 +412,7 @@ addLayer("p", {
     33: {
       title: "The booster V3",
       description: "Mult point gain by 1e9 but Star^1.005",
-      cost: new Decimal(2e26),
+      cost: new Decimal(2e25),
       unlocked() {
         return hasUpgrade("p", "32");
       },
@@ -538,7 +538,7 @@ addLayer("p", {
     45: {
       title: "Planet Ahh energy",
       description: "mult planet gain by 2 ",
-      cost: new Decimal(1e72),
+      cost: new Decimal(1e60),
       unlocked() {
         return hasUpgrade("p", "44");
       },
@@ -556,7 +556,7 @@ addLayer("p", {
     52: {
       title: "The booster V6",
       description: "mult points gain by 8 but Star gain^0.97",
-      cost: new Decimal(1e64),
+      cost: new Decimal(1e62),
       unlocked() {
         return hasUpgrade("p", "51");
       },
@@ -566,7 +566,7 @@ addLayer("p", {
     53: {
       title: "The booster V7",
       description: "mult points gain by 75 but Star gain^0.973",
-      cost: new Decimal(3e70),
+      cost: new Decimal(3e64),
       unlocked() {
         return hasUpgrade("p", "52");
       },
@@ -576,7 +576,7 @@ addLayer("p", {
     54: {
       title: "The booster V8",
       description: "mult points gain by 100 but Star gain^0.99",
-      cost: new Decimal(1e73),
+      cost: new Decimal(1e70),
       unlocked() {
         return hasUpgrade("p", "53");
       },
