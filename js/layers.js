@@ -23,7 +23,7 @@ addLayer("p", {
     return player.points;
   },
   type: "normal",
-  exponent: 0.5,
+  exponent: 50.40,
 
   // ⭐️ 修正後的 gainMult：統一用 mult 變數累積所有 Star 的加成
   gainMult() {
